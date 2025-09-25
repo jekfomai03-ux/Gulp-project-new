@@ -1,0 +1,92 @@
+
+.reviews
+{
+	margin-bottom: 72px;
+	&__rew
+	{
+		gap: 47px;
+	}
+
+	&__title
+	{
+		font-family: Formular-Bold;
+		font-weight: 900;
+		font-size: 30px;
+		line-height: 36px;
+		margin-bottom: 32px;
+	}
+
+	&__wrapp
+	{
+		display: flex;
+		align-items: center;
+		flex-direction: column;
+	}
+
+	&__texts
+	{
+		justify-content: space-between;
+		background: #F9FAFB;
+		gap: 30px;
+		border-radius: 16px;
+		padding: 32px 43px;
+		max-width: 637px;
+		width: 100%;
+		flex-shrink: 0;
+		transition: .7s;
+	}
+
+	&__block
+	{
+		display: flex;
+		gap: 24px;
+		overflow: hidden;
+		width: 100%;
+		
+
+
+		&-text
+		{
+			font-family: Formular-bold;
+			font-weight: 700;
+			font-size: 24px;
+			line-height: 32px;
+		}
+
+		&-name
+		{
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			font-weight: 300;
+			font-size: 24px;
+			line-height: 32px;
+			color: #6B7280;
+		}
+	}
+	&__block div
+	{
+		display: flex;
+		flex-direction: column;
+	}
+}
+
+@media(max-width: 1520px)
+{
+	.reviews__block-text
+	{
+		font-size: 18px;
+	}
+	.reviews__block-name
+	{
+		font-size: 18px;
+	}
+}
+
+@media(max-width: 758px)
+{
+	.reviews__texts
+	{
+		width: 100%;
+	}
+}

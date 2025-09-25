@@ -1,0 +1,54 @@
+.advantage
+{
+	margin-bottom:72px;
+}
+.advantage-title
+{
+	display: flex;
+	justify-content: center;
+	font-family: Formular-bold;
+	font-size: 30px;
+	line-height: 36px;
+	margin-bottom: 24px;
+}
+.advantage__elements
+{
+	display: grid;
+	grid-template-columns: repeat(auto-fill,minmax(447px,1fr));
+	grid-gap: 24px;
+}
+.advantage__elements-item
+{
+	display: flex;
+	align-items: center;
+	gap: 12px;
+
+}
+.advantage__elements-info
+{
+	display: flex;
+	gap: 12px;
+	flex-direction: column;
+}
+.advantage__item-title
+{
+	font-family: Formular-Bold;
+	font-size: 24px;
+	line-height: 32px;
+}
+.advantage__item-text
+{
+	font-size: 14px;
+	line-height: 20px;
+}
+@media(max-width: 910px)
+{
+	.advantage__elements
+	{
+	
+	}
+}
+
+
+
+
